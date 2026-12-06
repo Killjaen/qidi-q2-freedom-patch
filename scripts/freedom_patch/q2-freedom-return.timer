@@ -1,0 +1,11 @@
+[Unit]
+Description=QIDI Q2 Freedom Patch rollback window
+
+[Timer]
+OnActiveSec=30min
+AccuracySec=1s
+Unit=q2-freedom-return.service
+
+[Install]
+WantedBy=timers.target
+

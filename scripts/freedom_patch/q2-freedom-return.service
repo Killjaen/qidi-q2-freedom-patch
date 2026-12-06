@@ -1,0 +1,11 @@
+[Unit]
+Description=QIDI Q2 Freedom Patch factory HMI rollback
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I -B /usr/local/lib/q2-freedom/q2_freedom.py guard
+Restart=on-failure
+RestartSec=60s
+TimeoutStartSec=5min
+

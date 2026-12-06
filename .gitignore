@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.elf
+*.bin
+*.img
+*.zip
+*.tar*
+*.log
+*.jsonl
+*.pem
+*.key
+qidiclient
+qidiclient.*
+
