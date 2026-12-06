@@ -4,7 +4,7 @@ The generator, HMI controller, rollback helper, final installer, systemd units a
 
 The packaging review found no imported or vendored third-party source in the selected files. Execution uses the Python standard library and Linux utilities already present on the printer, including systemd. Those dependencies are outside the archive. The generator checks and edits three instructions in a local copy of a factory executable. The factory executable and generated ELF are outside the release.
 
-The source snapshot contains no project license grant. The owner must confirm the license and add its text before presenting this package as an open-source release. The project’s source license does not grant rights to redistribute QIDI firmware or generated binaries.
+The original project source and documentation in this repository are released under the [MIT License](LICENSE), copyright (c) 2026 Killjaen. The license does not cover QIDI firmware, the generated executable, or third-party dependencies, and does not grant rights to redistribute those materials.
 
 References: [Python licensing](https://docs.python.org/3/license.html) · [GitHub repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
