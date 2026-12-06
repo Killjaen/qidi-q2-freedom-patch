@@ -1,6 +1,8 @@
 # QIDI Q2 Freedom Patch v0.1.0
 
-[Українська](README.uk.md) · [Source and licensing](PROVENANCE.md)
+**Experimental pre-release — not a fully validated production installer.**
+
+[Українська](README.uk.md) · [Source and licensing](PROVENANCE.md) · [MIT License](LICENSE)
 
 This release targets automatic online firmware checks and update offers on the QIDI Q2. It generates a patched copy from the printer’s own `qidiclient`. A systemd `BindReadOnlyPaths` drop-in exposes the copy to the HMI service. The factory ELF and `core.conf` stay intact. The package contains its own tooling and requires an existing Python 3.9+ installation, systemd and sudo access on the printer.
 
